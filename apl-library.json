@@ -1,0 +1,20 @@
+{
+  "name": "crewmemory",
+  "package": "crewmemory-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة crewmemory للغة APL",
+  "description": "مكتبة crewmemory للغة APL. كلمات عربية للغة APL تلف حزمة crewmemory.",
+  "entry": "crewmemory_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "crewmemory-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "crewmemory"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-crewmemory"
+}
